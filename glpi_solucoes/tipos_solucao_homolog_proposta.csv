@@ -1,0 +1,31 @@
+Tipo novo;Uso principal;Observacao
+Orientacao ao usuario;Caso resolvido com instrucao ao usuario;Mantido e reforcado pelo historico
+Ajuste de configuracao;Parametro, cache, configuracao, layout ou ajuste geral;Mantido e muito recorrente
+Atualizacao aplicada;Correcao por update, patch ou funcao atualizada;Mantido
+Correcao de regra;Ajuste de regra de negocio;Mantido para uso futuro
+Correcao de dados / base;Ajuste de dados, base ou cadastro;Mantido para uso futuro
+Reprocessamento executado;Reexecucao de rotina, fila ou processamento;Mantido para uso futuro
+Ajuste de API / integracao;Falha corrigida em integracao ou API;Mantido
+Acionamento de terceiro;Necessario acionar parceiro, operadora ou fornecedor;Mantido e recebeu casos da Porto/provedor
+Criacao de acesso;Criacao de login, conta, e-mail ou acesso novo;Mantido
+Ajuste de permissao;Alteracao de permissao, perfil, pasta ou vinculo;Mantido
+Reset de senha / desbloqueio;Reset, desbloqueio ou reativacao de acesso;Mantido
+Instalacao / atualizacao de software;Instalacao ou atualizacao de software;Mantido
+Regeneracao de boleto;Correcao ou nova emissao de boleto;Mantido
+Ajuste de valor;Ajuste de valor, verba ou indenizacao;Mantido
+Troca por defeito;Troca por falha confirmada no item;Mantido
+Troca por mau uso;Troca apos dano por uso inadequado;Mantido
+Entrega ou substituicao de item;Entrega de item, toner, memoria ou substituicao sem mau uso;Mantido
+Reconexao / restabelecimento;Chip, WhatsApp, canal ou servico restabelecido;Mantido
+Aberto incorretamente;Chamado aberto indevidamente;Mantido
+Informacao insuficiente;Nao foi possivel concluir por falta de dados;Mantido
+Encerrado sem interacao;Chamado encerrado sem retorno ou continuidade;Mantido
+Regularizacao de acordo / negociacao;Acordo ativo, cancelado, reativado, ajuste de parcelas ou tratativa de negociacao;Novo tipo criado a partir do legado
+Analise / validacao;Casos encerrados com validacao, teste ou analise concluida;Novo tipo criado a partir do legado
+Aguardando prazo externo;Casos com chip banido, prazo externo ou necessidade de aguardar janela de liberacao;Novo tipo criado a partir do legado
+Manutencao preventiva de equipamento;Limpeza, revisao fisica, upgrade simples ou manutencao preventiva de hardware;Novo tipo criado na segunda passada do legado
+Configuracao de periferico;Ajuste de camera, webcam, microfone, audio, cabo ou periferico sem troca;Novo tipo criado na segunda passada do legado
+Sem falha identificada;Validacao realizada sem evidencia de erro ou sem necessidade de correcao tecnica;Novo tipo criado na segunda passada do legado
+Direcionamento para area responsavel;Chamado orientado ou redirecionado para a equipe correta;Novo tipo criado na segunda passada do legado
+Ajuste de comunicacao / campanha;Ajuste em template, tabulacao, historico de conversas, campanha, audio ou fluxo de comunicacao;Novo tipo criado na segunda passada do legado
+Fechamento sem detalhamento tecnico;Fechamentos legados muito vagos, normalmente com texto como feito ou ajustado sem contexto suficiente;Residual mantido apenas quando o historico nao permite classificar com seguranca

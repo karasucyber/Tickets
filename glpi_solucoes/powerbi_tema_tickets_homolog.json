@@ -1,0 +1,71 @@
+{
+  "name": "GLPI Tickets Homolog",
+  "dataColors": [
+    "#0F4C81",
+    "#F28E2B",
+    "#2A9D8F",
+    "#C84C09",
+    "#6B8E23",
+    "#A23B72",
+    "#4C78A8",
+    "#E15759"
+  ],
+  "background": "#F6F4EE",
+  "foreground": "#1F2A37",
+  "tableAccent": "#0F4C81",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1F2A37" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D6D3D1" } },
+            "radius": 6
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0F4C81" } },
+            "fontSize": 24,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#475569" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVerticalColor": { "solid": { "color": "#E7E5E4" } },
+            "gridHorizontalColor": { "solid": { "color": "#E7E5E4" } }
+          }
+        ]
+      }
+    }
+  }
+}

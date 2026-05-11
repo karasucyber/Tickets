@@ -1,0 +1,153 @@
+-- Tabela sugerida no Power BI: Tickets
+-- Base sugerida: powerbi_tickets_dataset_homolog.sql
+
+Total Tickets =
+DISTINCTCOUNT(Tickets[ticket_id])
+
+Tickets Novos =
+CALCULATE(
+    [Total Tickets],
+    Tickets[status_ticket] = "Novo"
+)
+
+Tickets Em Atendimento =
+CALCULATE(
+    [Total Tickets],
+    Tickets[status_ticket] IN {
+        "Em atendimento (atribuido)",
+        "Em atendimento (planejado)",
+        "Pendente"
+    }
+)
+
+Tickets Fechados =
+CALCULATE(
+    [Total Tickets],
+    Tickets[status_ticket] IN {
+        "Solucionado",
+        "Fechado"
+    }
+)
+
+Percentual Fechados =
+DIVIDE([Tickets Fechados], [Total Tickets], 0)
+
+Tickets Sem Solucao Registrada =
+CALCULATE(
+    [Total Tickets],
+    Tickets[tipo_solucao] IN {
+        "Em atendimento / sem solucao registrada",
+        "Fechado / sem solucao registrada"
+    }
+)
+
+Tickets Com Solucao Sintetica =
+CALCULATE(
+    [Total Tickets],
+    LEFT(Tickets[tipo_solucao], 24) = "Sem registro de solucao"
+)
+
+Tickets Com Solucao Real =
+[Total Tickets] - [Tickets Com Solucao Sintetica] - [Tickets Sem Solucao Registrada]
+
+Percentual Solucao Real =
+DIVIDE([Tickets Com Solucao Real], [Total Tickets], 0)
+
+Percentual Solucao Sintetica =
+DIVIDE([Tickets Com Solucao Sintetica], [Total Tickets], 0)
+
+Percentual Sem Solucao =
+DIVIDE([Tickets Sem Solucao Registrada], [Total Tickets], 0)
+
+Tickets Acordo Proposta =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria] = "Triagem > Sistema > Acordo / Proposta"
+)
+
+Tickets Sistema Erro =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria] = "Triagem > Sistema > Erro"
+)
+
+Tickets WhatsApp SVV =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria] = "Triagem > Sistema > WhatsApp / SVV"
+)
+
+Tickets Hardware =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Hardware"
+)
+
+Tickets Sistema =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Sistema"
+)
+
+Tickets Acesso =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Acesso"
+)
+
+Tickets Rede =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Rede"
+)
+
+Tickets Comunicacao =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Comunicacao"
+)
+
+Tickets Administrativo =
+CALCULATE(
+    [Total Tickets],
+    Tickets[categoria_nivel_1] = "Administrativo"
+)
+
+Tickets Ultimos 30 Dias =
+CALCULATE(
+    [Total Tickets],
+    DATESINPERIOD(
+        Tickets[data_abertura_dia],
+        MAX(Tickets[data_abertura_dia]),
+        -30,
+        DAY
+    )
+)
+
+Tickets Mes Atual =
+CALCULATE(
+    [Total Tickets],
+    FILTER(
+        ALL(Tickets[data_abertura_dia]),
+        YEAR(Tickets[data_abertura_dia]) = YEAR(TODAY())
+            && MONTH(Tickets[data_abertura_dia]) = MONTH(TODAY())
+    )
+)
+
+Ranking Categoria =
+RANKX(
+    ALL(Tickets[categoria]),
+    [Total Tickets],
+    ,
+    DESC,
+    DENSE
+)
+
+Ranking Solucao =
+RANKX(
+    ALL(Tickets[tipo_solucao]),
+    [Total Tickets],
+    ,
+    DESC,
+    DENSE
+)

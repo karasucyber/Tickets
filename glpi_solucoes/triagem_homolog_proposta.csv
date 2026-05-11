@@ -1,0 +1,33 @@
+Categoria pai;Subcategoria;Por que entrou
+Hardware;Mouse;Aparece no historico como chamado proprio
+Hardware;Teclado;Aparece no historico como chamado proprio
+Hardware;Monitor;Aparece no historico como chamado proprio
+Hardware;Headset;Aparece no historico como chamado proprio
+Hardware;Impressora;Aparece no historico como chamado proprio
+Hardware;Lentidao;Mantem a triagem simples para equipamento lento ou travando
+Hardware;Erro;Cobertura para falha geral de equipamento sem item claro
+Sistema;Acordo / Proposta;Tema mais recorrente do historico
+Sistema;API;Volume alto e muito recorrente
+Sistema;Boleto;Tema recorrente e facil para operador identificar
+Sistema;Cadastro / Base;Tema recorrente ligado a contrato, sinistro e base
+Sistema;Consistencia de dados;Entrou porque ha volume alto de inconsistencias no calculo e acordo
+Sistema;Gravacao;Entrou por volume relevante de erro ao gravar ou regravar acordo
+Sistema;Negociacao;Entrou porque ha bloqueios e liberacoes de negociacao bem recorrentes
+Sistema;Recupera;Tema recorrente e reconhecivel para o operador
+Sistema;Regra;Agrupa erro 14, erro entre parenteses e nenhuma regra encontrada
+Sistema;WhatsApp / SVV;Tema proprio no historico
+Sistema;Erro;Cobertura para falha geral em sistema sem detalhe melhor
+Acesso;Computador;Criação ou ajuste de acesso de maquina ou computador
+Acesso;Protheus / Flex;Tema proprio e recorrente
+Acesso;Recupera;Acesso ou permissao no Recupera
+Acesso;E-mail;Criacao, assinatura ou falha de acesso ao e-mail
+Rede;Internet;Tema proprio e recorrente
+Rede;VPN;Vale separado porque o operador identifica rapido
+Rede;Portal / Site;Tema proprio do historico
+Rede;Chip;Tema proprio do historico
+Comunicacao;E-mail;Problema geral de funcionamento do e-mail
+Comunicacao;WhatsApp;Falha operacional do canal WhatsApp
+Comunicacao;Ligacao;Linha ruim ou ligacao cortando
+Comunicacao;Audio;Chiado, mudo ou falha de audio
+Administrativo;Ajuste de valor;Tema recorrente de indenizacao e ajuste de valor
+Administrativo;Solicitacao;Cobertura para demanda interna administrativa

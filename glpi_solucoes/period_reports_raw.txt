@@ -1,0 +1,1645 @@
+ano_mes	nome_solucao	quantidade
+2025-06	Sem registro de solucao - Acordo / Proposta	23
+2025-06	Sem registro de solucao - Acordo / Proposta	17
+2025-06	Sem registro de solucao - Acordo / Proposta	14
+2025-06	Sem registro de solucao - Acordo / Proposta	13
+2025-06	Sem registro de solucao - Acordo / Proposta	13
+2025-06	Sem registro de solucao - Sistema	5
+2025-06	Em atendimento / sem solucao registrada	3
+2025-06	Sem registro de solucao - Acesso	2
+2025-06	Sem registro de solucao - Sistema	2
+2025-06	Sem registro de solucao - Sistema	2
+2025-06	Sem registro de solucao - Sistema	2
+2025-06	Em atendimento / sem solucao registrada	1
+2025-06	Em atendimento / sem solucao registrada	1
+2025-06	Sem registro de solucao - Acordo / Proposta	1
+2025-06	Sem registro de solucao - Administrativo	1
+2025-06	Sem registro de solucao - Administrativo	1
+2025-06	Sem registro de solucao - Administrativo	1
+2025-06	Sem registro de solucao - Boleto	1
+2025-06	Sem registro de solucao - Cadastro / Base	1
+2025-06	Sem registro de solucao - Hardware	1
+2025-06	Sem registro de solucao - Regra	1
+2025-06	Sem registro de solucao - Sistema	1
+2025-06	Sem registro de solucao - Sistema	1
+2025-07	Sem registro de solucao - Acordo / Proposta	14
+2025-07	Sem registro de solucao - Acordo / Proposta	11
+2025-07	Sem registro de solucao - Acordo / Proposta	10
+2025-07	Sem registro de solucao - Acordo / Proposta	10
+2025-07	Sem registro de solucao - Acordo / Proposta	8
+2025-07	Sem registro de solucao - Acordo / Proposta	8
+2025-07	Sem registro de solucao - Acordo / Proposta	8
+2025-07	Sem registro de solucao - Acordo / Proposta	8
+2025-07	Sem registro de solucao - Acordo / Proposta	7
+2025-07	Sem registro de solucao - Acordo / Proposta	7
+2025-07	Sem registro de solucao - Acordo / Proposta	7
+2025-07	Sem registro de solucao - Acordo / Proposta	6
+2025-07	Sem registro de solucao - Acordo / Proposta	5
+2025-07	Sem registro de solucao - Acordo / Proposta	5
+2025-07	Sem registro de solucao - Acordo / Proposta	5
+2025-07	Sem registro de solucao - Acordo / Proposta	4
+2025-07	Sem registro de solucao - Acordo / Proposta	4
+2025-07	Sem registro de solucao - Acordo / Proposta	4
+2025-07	Sem registro de solucao - Acordo / Proposta	4
+2025-07	Sem registro de solucao - Acordo / Proposta	3
+2025-07	Sem registro de solucao - Acordo / Proposta	3
+2025-07	Sem registro de solucao - Acesso	2
+2025-07	Sem registro de solucao - Acordo / Proposta	2
+2025-07	Sem registro de solucao - API	2
+2025-07	Sem registro de solucao - Cadastro / Base	2
+2025-07	Sem registro de solucao - Cadastro / Base	2
+2025-07	Em atendimento / sem solucao registrada	1
+2025-07	Sem registro de solucao - Acesso	1
+2025-07	Sem registro de solucao - Acordo / Proposta	1
+2025-07	Sem registro de solucao - Boleto	1
+2025-07	Sem registro de solucao - Cadastro / Base	1
+2025-07	Sem registro de solucao - Cadastro / Base	1
+2025-07	Sem registro de solucao - Hardware	1
+2025-07	Sem registro de solucao - Hardware	1
+2025-07	Sem registro de solucao - Hardware	1
+2025-07	Sem registro de solucao - Negociacao	1
+2025-07	Sem registro de solucao - Protheus / Flex	1
+2025-07	Sem registro de solucao - Protheus / Flex	1
+2025-07	Sem registro de solucao - Recupera	1
+2025-07	Sem registro de solucao - Rede / Chip	1
+2025-07	Sem registro de solucao - Regra	1
+2025-07	Sem registro de solucao - Regra	1
+2025-07	Sem registro de solucao - Sistema	1
+2025-07	Sem registro de solucao - Sistema	1
+2025-07	Sem registro de solucao - Sistema	1
+2025-07	Sem registro de solucao - Sistema	1
+2025-08	Sem registro de solucao - Acordo / Proposta	10
+2025-08	Sem registro de solucao - Acordo / Proposta	8
+2025-08	Sem registro de solucao - Acordo / Proposta	7
+2025-08	Sem registro de solucao - Acordo / Proposta	6
+2025-08	Sem registro de solucao - Acordo / Proposta	4
+2025-08	Sem registro de solucao - Acordo / Proposta	4
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	3
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Acordo / Proposta	2
+2025-08	Sem registro de solucao - Sistema	2
+2025-08	Em atendimento / sem solucao registrada	1
+2025-08	Sem registro de solucao - Acesso	1
+2025-08	Sem registro de solucao - Acordo / Proposta	1
+2025-08	Sem registro de solucao - Acordo / Proposta	1
+2025-08	Sem registro de solucao - Acordo / Proposta	1
+2025-08	Sem registro de solucao - Administrativo	1
+2025-08	Sem registro de solucao - API	1
+2025-08	Sem registro de solucao - Boleto	1
+2025-08	Sem registro de solucao - Boleto	1
+2025-08	Sem registro de solucao - Boleto	1
+2025-08	Sem registro de solucao - Boleto	1
+2025-08	Sem registro de solucao - Boleto	1
+2025-08	Sem registro de solucao - Cadastro / Base	1
+2025-08	Sem registro de solucao - Cadastro / Base	1
+2025-08	Sem registro de solucao - Cadastro / Base	1
+2025-08	Sem registro de solucao - Cadastro / Base	1
+2025-08	Sem registro de solucao - Hardware	1
+2025-08	Sem registro de solucao - Negociacao	1
+2025-08	Sem registro de solucao - Negociacao	1
+2025-08	Sem registro de solucao - Negociacao	1
+2025-08	Sem registro de solucao - Recupera	1
+2025-08	Sem registro de solucao - Rede / Chip	1
+2025-08	Sem registro de solucao - Rede / Chip	1
+2025-08	Sem registro de solucao - Regra	1
+2025-08	Sem registro de solucao - Sistema	1
+2025-08	Sem registro de solucao - WhatsApp / SVV	1
+2025-09	Sem registro de solucao - Acordo / Proposta	10
+2025-09	Sem registro de solucao - Acordo / Proposta	7
+2025-09	Sem registro de solucao - Acordo / Proposta	7
+2025-09	Sem registro de solucao - Acordo / Proposta	6
+2025-09	Sem registro de solucao - Acordo / Proposta	6
+2025-09	Sem registro de solucao - Acordo / Proposta	6
+2025-09	Sem registro de solucao - Acordo / Proposta	6
+2025-09	Sem registro de solucao - Acordo / Proposta	5
+2025-09	Sem registro de solucao - Acordo / Proposta	5
+2025-09	Sem registro de solucao - Acordo / Proposta	5
+2025-09	Sem registro de solucao - Acordo / Proposta	5
+2025-09	Sem registro de solucao - Acordo / Proposta	4
+2025-09	Sem registro de solucao - Acordo / Proposta	4
+2025-09	Sem registro de solucao - Acordo / Proposta	4
+2025-09	Em atendimento / sem solucao registrada	3
+2025-09	Sem registro de solucao - Acordo / Proposta	3
+2025-09	Sem registro de solucao - Acordo / Proposta	3
+2025-09	Ajuste de API / integracao	2
+2025-09	Em atendimento / sem solucao registrada	2
+2025-09	Sem registro de solucao - Acordo / Proposta	2
+2025-09	Sem registro de solucao - Acordo / Proposta	2
+2025-09	Sem registro de solucao - Acordo / Proposta	2
+2025-09	Sem registro de solucao - Negociacao	2
+2025-09	Sem registro de solucao - Negociacao	2
+2025-09	Em atendimento / sem solucao registrada	1
+2025-09	Sem registro de solucao - Acordo / Proposta	1
+2025-09	Sem registro de solucao - Acordo / Proposta	1
+2025-09	Sem registro de solucao - Acordo / Proposta	1
+2025-09	Sem registro de solucao - Acordo / Proposta	1
+2025-09	Sem registro de solucao - Acordo / Proposta	1
+2025-09	Sem registro de solucao - Boleto	1
+2025-09	Sem registro de solucao - Boleto	1
+2025-09	Sem registro de solucao - Comunicacao	1
+2025-09	Sem registro de solucao - Hardware	1
+2025-09	Sem registro de solucao - Hardware	1
+2025-09	Sem registro de solucao - Negociacao	1
+2025-09	Sem registro de solucao - Negociacao	1
+2025-09	Sem registro de solucao - Negociacao	1
+2025-09	Sem registro de solucao - Recupera	1
+2025-09	Sem registro de solucao - Sistema	1
+2025-09	Sem registro de solucao - Sistema	1
+2025-09	Sem registro de solucao - Sistema	1
+2025-09	Sem registro de solucao - WhatsApp / SVV	1
+2025-10	Sem registro de solucao - Acordo / Proposta	14
+2025-10	Sem registro de solucao - Acordo / Proposta	12
+2025-10	Sem registro de solucao - Acordo / Proposta	11
+2025-10	Sem registro de solucao - Acordo / Proposta	10
+2025-10	Sem registro de solucao - Acordo / Proposta	8
+2025-10	Sem registro de solucao - Acordo / Proposta	8
+2025-10	Sem registro de solucao - Acordo / Proposta	7
+2025-10	Sem registro de solucao - Acordo / Proposta	7
+2025-10	Sem registro de solucao - Acordo / Proposta	7
+2025-10	Sem registro de solucao - Acordo / Proposta	6
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	5
+2025-10	Sem registro de solucao - Acordo / Proposta	4
+2025-10	Sem registro de solucao - Acordo / Proposta	4
+2025-10	Sem registro de solucao - Hardware	4
+2025-10	Sem registro de solucao - Acordo / Proposta	3
+2025-10	Sem registro de solucao - Acordo / Proposta	3
+2025-10	Sem registro de solucao - Acordo / Proposta	3
+2025-10	Sem registro de solucao - Cadastro / Base	3
+2025-10	Sem registro de solucao - Sistema	3
+2025-10	Sem registro de solucao - Acordo / Proposta	2
+2025-10	Sem registro de solucao - Cadastro / Base	2
+2025-10	Sem registro de solucao - Negociacao	2
+2025-10	Sem registro de solucao - Rede / Chip	2
+2025-10	Sem registro de solucao - Rede / Chip	2
+2025-10	Sem registro de solucao - Sistema	2
+2025-10	Em atendimento / sem solucao registrada	1
+2025-10	Em atendimento / sem solucao registrada	1
+2025-10	Em atendimento / sem solucao registrada	1
+2025-10	Fechamento sem detalhamento tecnico	1
+2025-10	Fechamento sem detalhamento tecnico	1
+2025-10	Reconexao / restabelecimento	1
+2025-10	Reconexao / restabelecimento	1
+2025-10	Sem registro de solucao - Acesso	1
+2025-10	Sem registro de solucao - Acordo / Proposta	1
+2025-10	Sem registro de solucao - Acordo / Proposta	1
+2025-10	Sem registro de solucao - API	1
+2025-10	Sem registro de solucao - Cadastro / Base	1
+2025-10	Sem registro de solucao - Cadastro / Base	1
+2025-10	Sem registro de solucao - Comunicacao	1
+2025-10	Sem registro de solucao - Hardware	1
+2025-10	Sem registro de solucao - Hardware	1
+2025-10	Sem registro de solucao - Hardware	1
+2025-10	Sem registro de solucao - Hardware	1
+2025-10	Sem registro de solucao - Negociacao	1
+2025-10	Sem registro de solucao - Protheus / Flex	1
+2025-10	Sem registro de solucao - Protheus / Flex	1
+2025-10	Sem registro de solucao - Recupera	1
+2025-10	Sem registro de solucao - Recupera	1
+2025-10	Sem registro de solucao - Rede / Chip	1
+2025-10	Sem registro de solucao - Rede / Chip	1
+2025-10	Sem registro de solucao - Rede / Chip	1
+2025-10	Sem registro de solucao - Rede / Chip	1
+2025-10	Sem registro de solucao - Rede / Chip	1
+2025-10	Sem registro de solucao - Sistema	1
+2025-10	Sem registro de solucao - Sistema	1
+2025-10	Sem registro de solucao - Sistema	1
+2025-10	Sem registro de solucao - WhatsApp / SVV	1
+2025-10	Sem registro de solucao - WhatsApp / SVV	1
+2025-10	Sem registro de solucao - WhatsApp / SVV	1
+2025-11	Sem registro de solucao - Acordo / Proposta	11
+2025-11	Sem registro de solucao - Acordo / Proposta	10
+2025-11	Sem registro de solucao - Acordo / Proposta	10
+2025-11	Sem registro de solucao - Acordo / Proposta	9
+2025-11	Sem registro de solucao - Acordo / Proposta	9
+2025-11	Sem registro de solucao - Acordo / Proposta	8
+2025-11	Sem registro de solucao - Acordo / Proposta	8
+2025-11	Sem registro de solucao - Acordo / Proposta	8
+2025-11	Sem registro de solucao - Acordo / Proposta	8
+2025-11	Sem registro de solucao - Acordo / Proposta	8
+2025-11	Sem registro de solucao - Acordo / Proposta	7
+2025-11	Sem registro de solucao - Acordo / Proposta	7
+2025-11	Sem registro de solucao - Acordo / Proposta	7
+2025-11	Sem registro de solucao - Acordo / Proposta	6
+2025-11	Sem registro de solucao - Acordo / Proposta	5
+2025-11	Sem registro de solucao - Acordo / Proposta	5
+2025-11	Sem registro de solucao - Acordo / Proposta	5
+2025-11	Sem registro de solucao - Acordo / Proposta	4
+2025-11	Sem registro de solucao - Negociacao	3
+2025-11	Sem registro de solucao - Acordo / Proposta	2
+2025-11	Sem registro de solucao - Boleto	2
+2025-11	Sem registro de solucao - Hardware	2
+2025-11	Sem registro de solucao - Negociacao	2
+2025-11	Sem registro de solucao - Rede / Chip	2
+2025-11	Sem registro de solucao - Rede / Chip	2
+2025-11	Em atendimento / sem solucao registrada	1
+2025-11	Fechamento sem detalhamento tecnico	1
+2025-11	Fechamento sem detalhamento tecnico	1
+2025-11	Fechamento sem detalhamento tecnico	1
+2025-11	Sem registro de solucao - Acesso	1
+2025-11	Sem registro de solucao - Acesso	1
+2025-11	Sem registro de solucao - Acordo / Proposta	1
+2025-11	Sem registro de solucao - Aplicativo / Software	1
+2025-11	Sem registro de solucao - Boleto	1
+2025-11	Sem registro de solucao - Boleto	1
+2025-11	Sem registro de solucao - Boleto	1
+2025-11	Sem registro de solucao - Cadastro / Base	1
+2025-11	Sem registro de solucao - Cadastro / Base	1
+2025-11	Sem registro de solucao - Comunicacao	1
+2025-11	Sem registro de solucao - Hardware	1
+2025-11	Sem registro de solucao - Hardware	1
+2025-11	Sem registro de solucao - Hardware	1
+2025-11	Sem registro de solucao - Hardware	1
+2025-11	Sem registro de solucao - Negociacao	1
+2025-11	Sem registro de solucao - Negociacao	1
+2025-11	Sem registro de solucao - Protheus / Flex	1
+2025-11	Sem registro de solucao - Recupera	1
+2025-11	Sem registro de solucao - Rede / Chip	1
+2025-11	Sem registro de solucao - Rede / Chip	1
+2025-11	Sem registro de solucao - Rede / Chip	1
+2025-11	Sem registro de solucao - Sistema	1
+2025-11	Sem registro de solucao - WhatsApp / SVV	1
+2025-12	Sem registro de solucao - Acordo / Proposta	10
+2025-12	Sem registro de solucao - Acordo / Proposta	8
+2025-12	Sem registro de solucao - Acordo / Proposta	7
+2025-12	Sem registro de solucao - Acordo / Proposta	7
+2025-12	Sem registro de solucao - Acordo / Proposta	7
+2025-12	Sem registro de solucao - Acordo / Proposta	7
+2025-12	Sem registro de solucao - Acordo / Proposta	7
+2025-12	Sem registro de solucao - Acordo / Proposta	6
+2025-12	Sem registro de solucao - Acordo / Proposta	6
+2025-12	Sem registro de solucao - Acordo / Proposta	5
+2025-12	Sem registro de solucao - Acordo / Proposta	5
+2025-12	Sem registro de solucao - Acordo / Proposta	5
+2025-12	Sem registro de solucao - Acordo / Proposta	4
+2025-12	Sem registro de solucao - Acordo / Proposta	4
+2025-12	Sem registro de solucao - Acordo / Proposta	4
+2025-12	Sem registro de solucao - Acordo / Proposta	4
+2025-12	Sem registro de solucao - Acordo / Proposta	3
+2025-12	Sem registro de solucao - Acordo / Proposta	3
+2025-12	Sem registro de solucao - Acordo / Proposta	3
+2025-12	Sem registro de solucao - Acordo / Proposta	3
+2025-12	Sem registro de solucao - Acordo / Proposta	3
+2025-12	Sem registro de solucao - Acordo / Proposta	2
+2025-12	Sem registro de solucao - Acordo / Proposta	2
+2025-12	Sem registro de solucao - Acordo / Proposta	2
+2025-12	Sem registro de solucao - Acordo / Proposta	2
+2025-12	Sem registro de solucao - Negociacao	2
+2025-12	Sem registro de solucao - Rede / Chip	2
+2025-12	Analise / validacao	1
+2025-12	Analise / validacao	1
+2025-12	Fechamento sem detalhamento tecnico	1
+2025-12	Fechamento sem detalhamento tecnico	1
+2025-12	Regularizacao de acordo / negociacao	1
+2025-12	Sem registro de solucao - Acesso	1
+2025-12	Sem registro de solucao - Cadastro / Base	1
+2025-12	Sem registro de solucao - Cadastro / Base	1
+2025-12	Sem registro de solucao - Cadastro / Base	1
+2025-12	Sem registro de solucao - Comunicacao	1
+2025-12	Sem registro de solucao - Hardware	1
+2025-12	Sem registro de solucao - Hardware	1
+2025-12	Sem registro de solucao - Hardware	1
+2025-12	Sem registro de solucao - Negociacao	1
+2025-12	Sem registro de solucao - Negociacao	1
+2025-12	Sem registro de solucao - Negociacao	1
+2025-12	Sem registro de solucao - Recupera	1
+2025-12	Sem registro de solucao - Recupera	1
+2025-12	Sem registro de solucao - Recupera	1
+2025-12	Sem registro de solucao - Rede / Chip	1
+2025-12	Sem registro de solucao - Rede / Chip	1
+2025-12	Sem registro de solucao - Sistema	1
+2025-12	Sem registro de solucao - Sistema	1
+2025-12	Sem registro de solucao - Sistema	1
+2025-12	Sem registro de solucao - Sistema	1
+2025-12	Sem registro de solucao - WhatsApp / SVV	1
+2026-01	Sem registro de solucao - Acordo / Proposta	12
+2026-01	Sem registro de solucao - Acordo / Proposta	12
+2026-01	Sem registro de solucao - Acordo / Proposta	11
+2026-01	Sem registro de solucao - Acordo / Proposta	10
+2026-01	Sem registro de solucao - Acordo / Proposta	10
+2026-01	Sem registro de solucao - Acordo / Proposta	9
+2026-01	Sem registro de solucao - Acordo / Proposta	9
+2026-01	Sem registro de solucao - Acordo / Proposta	7
+2026-01	Sem registro de solucao - Acordo / Proposta	7
+2026-01	Sem registro de solucao - Acordo / Proposta	7
+2026-01	Sem registro de solucao - Acordo / Proposta	6
+2026-01	Sem registro de solucao - Acordo / Proposta	6
+2026-01	Sem registro de solucao - Acordo / Proposta	5
+2026-01	Sem registro de solucao - Acordo / Proposta	5
+2026-01	Sem registro de solucao - Acordo / Proposta	5
+2026-01	Sem registro de solucao - Acordo / Proposta	4
+2026-01	Sem registro de solucao - Acordo / Proposta	3
+2026-01	Sem registro de solucao - Negociacao	3
+2026-01	Sem registro de solucao - Acordo / Proposta	2
+2026-01	Sem registro de solucao - Acordo / Proposta	2
+2026-01	Sem registro de solucao - Acordo / Proposta	2
+2026-01	Analise / validacao	1
+2026-01	Em atendimento / sem solucao registrada	1
+2026-01	Regeneracao de boleto	1
+2026-01	Sem registro de solucao - Acordo / Proposta	1
+2026-01	Sem registro de solucao - Acordo / Proposta	1
+2026-01	Sem registro de solucao - Acordo / Proposta	1
+2026-01	Sem registro de solucao - Boleto	1
+2026-01	Sem registro de solucao - Cadastro / Base	1
+2026-01	Sem registro de solucao - Comunicacao	1
+2026-01	Sem registro de solucao - Hardware	1
+2026-01	Sem registro de solucao - Hardware	1
+2026-01	Sem registro de solucao - Hardware	1
+2026-01	Sem registro de solucao - Negociacao	1
+2026-01	Sem registro de solucao - Negociacao	1
+2026-01	Sem registro de solucao - Negociacao	1
+2026-01	Sem registro de solucao - Recupera	1
+2026-01	Sem registro de solucao - Rede / Chip	1
+2026-01	Sem registro de solucao - Rede / Chip	1
+2026-01	Sem registro de solucao - Rede / Chip	1
+2026-01	Sem registro de solucao - Rede / Chip	1
+2026-01	Sem registro de solucao - Rede / Chip	1
+2026-01	Sem registro de solucao - Regra	1
+2026-01	Sem registro de solucao - WhatsApp / SVV	1
+2026-01	Sem registro de solucao - WhatsApp / SVV	1
+2026-02	Sem registro de solucao - Acordo / Proposta	17
+2026-02	Regularizacao de acordo / negociacao	11
+2026-02	Sem registro de solucao - Acordo / Proposta	11
+2026-02	Sem registro de solucao - Acordo / Proposta	10
+2026-02	Sem registro de solucao - Acordo / Proposta	8
+2026-02	Sem registro de solucao - Acordo / Proposta	7
+2026-02	Fechamento sem detalhamento tecnico	6
+2026-02	Fechamento sem detalhamento tecnico	6
+2026-02	Sem registro de solucao - Acordo / Proposta	6
+2026-02	Sem registro de solucao - Acordo / Proposta	6
+2026-02	Fechamento sem detalhamento tecnico	5
+2026-02	Fechamento sem detalhamento tecnico	4
+2026-02	Regularizacao de acordo / negociacao	4
+2026-02	Sem registro de solucao - Acordo / Proposta	4
+2026-02	Sem registro de solucao - Acordo / Proposta	4
+2026-02	Sem registro de solucao - Acordo / Proposta	4
+2026-02	Sem registro de solucao - Acordo / Proposta	4
+2026-02	Analise / validacao	3
+2026-02	Fechamento sem detalhamento tecnico	3
+2026-02	Fechamento sem detalhamento tecnico	3
+2026-02	Fechamento sem detalhamento tecnico	3
+2026-02	Regularizacao de acordo / negociacao	3
+2026-02	Regularizacao de acordo / negociacao	3
+2026-02	Sem registro de solucao - Acordo / Proposta	3
+2026-02	Sem registro de solucao - Acordo / Proposta	3
+2026-02	Aguardando prazo externo	2
+2026-02	Fechamento sem detalhamento tecnico	2
+2026-02	Fechamento sem detalhamento tecnico	2
+2026-02	Regularizacao de acordo / negociacao	2
+2026-02	Regularizacao de acordo / negociacao	2
+2026-02	Sem registro de solucao - Acordo / Proposta	2
+2026-02	Sem registro de solucao - Hardware	2
+2026-02	Sem registro de solucao - Rede / Chip	2
+2026-02	Sem registro de solucao - Sistema	2
+2026-02	Acionamento de terceiro	1
+2026-02	Ajuste de permissao	1
+2026-02	Analise / validacao	1
+2026-02	Atualizacao aplicada	1
+2026-02	Em atendimento / sem solucao registrada	1
+2026-02	Em atendimento / sem solucao registrada	1
+2026-02	Entrega ou substituicao de item	1
+2026-02	Fechamento sem detalhamento tecnico	1
+2026-02	Reconexao / restabelecimento	1
+2026-02	Reconexao / restabelecimento	1
+2026-02	Regeneracao de boleto	1
+2026-02	Reset de senha / desbloqueio	1
+2026-02	Reset de senha / desbloqueio	1
+2026-02	Sem registro de solucao - Acesso	1
+2026-02	Sem registro de solucao - Administrativo	1
+2026-02	Sem registro de solucao - Administrativo	1
+2026-02	Sem registro de solucao - Hardware	1
+2026-02	Sem registro de solucao - Hardware	1
+2026-02	Sem registro de solucao - Negociacao	1
+2026-02	Sem registro de solucao - Negociacao	1
+2026-02	Sem registro de solucao - Negociacao	1
+2026-02	Sem registro de solucao - Protheus / Flex	1
+2026-02	Sem registro de solucao - Sistema	1
+2026-03	Em atendimento / sem solucao registrada	18
+2026-03	Ajuste de configuracao	13
+2026-03	Fechamento sem detalhamento tecnico	11
+2026-03	Fechamento sem detalhamento tecnico	9
+2026-03	Regularizacao de acordo / negociacao	9
+2026-03	Ajuste de configuracao	7
+2026-03	Em atendimento / sem solucao registrada	7
+2026-03	Analise / validacao	6
+2026-03	Regularizacao de acordo / negociacao	6
+2026-03	Ajuste de valor	5
+2026-03	Orientacao ao usuario	5
+2026-03	Orientacao ao usuario	5
+2026-03	Reconexao / restabelecimento	5
+2026-03	Ajuste de configuracao	4
+2026-03	Fechamento sem detalhamento tecnico	4
+2026-03	Informacao insuficiente	4
+2026-03	Orientacao ao usuario	4
+2026-03	Orientacao ao usuario	4
+2026-03	Regularizacao de acordo / negociacao	4
+2026-03	Regularizacao de acordo / negociacao	4
+2026-03	Regularizacao de acordo / negociacao	4
+2026-03	Acionamento de terceiro	3
+2026-03	Acionamento de terceiro	3
+2026-03	Ajuste de configuracao	3
+2026-03	Ajuste de configuracao	3
+2026-03	Fechamento sem detalhamento tecnico	3
+2026-03	Fechamento sem detalhamento tecnico	3
+2026-03	Fechamento sem detalhamento tecnico	3
+2026-03	Fechamento sem detalhamento tecnico	3
+2026-03	Fechamento sem detalhamento tecnico	3
+2026-03	Informacao insuficiente	3
+2026-03	Informacao insuficiente	3
+2026-03	Informacao insuficiente	3
+2026-03	Orientacao ao usuario	3
+2026-03	Orientacao ao usuario	3
+2026-03	Orientacao ao usuario	3
+2026-03	Regularizacao de acordo / negociacao	3
+2026-03	Sem registro de solucao - Acordo / Proposta	3
+2026-03	Aguardando prazo externo	2
+2026-03	Ajuste de comunicacao / campanha	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de configuracao	2
+2026-03	Ajuste de permissao	2
+2026-03	Ajuste de permissao	2
+2026-03	Ajuste de valor	2
+2026-03	Ajuste de valor	2
+2026-03	Analise / validacao	2
+2026-03	Analise / validacao	2
+2026-03	Analise / validacao	2
+2026-03	Configuracao de periferico	2
+2026-03	Configuracao de periferico	2
+2026-03	Configuracao de periferico	2
+2026-03	Em atendimento / sem solucao registrada	2
+2026-03	Entrega ou substituicao de item	2
+2026-03	Entrega ou substituicao de item	2
+2026-03	Fechamento sem detalhamento tecnico	2
+2026-03	Informacao insuficiente	2
+2026-03	Orientacao ao usuario	2
+2026-03	Orientacao ao usuario	2
+2026-03	Orientacao ao usuario	2
+2026-03	Reconexao / restabelecimento	2
+2026-03	Reconexao / restabelecimento	2
+2026-03	Regularizacao de acordo / negociacao	2
+2026-03	Regularizacao de acordo / negociacao	2
+2026-03	Troca por defeito	2
+2026-03	Acionamento de terceiro	1
+2026-03	Acionamento de terceiro	1
+2026-03	Aguardando prazo externo	1
+2026-03	Ajuste de API / integracao	1
+2026-03	Ajuste de API / integracao	1
+2026-03	Ajuste de comunicacao / campanha	1
+2026-03	Ajuste de comunicacao / campanha	1
+2026-03	Ajuste de comunicacao / campanha	1
+2026-03	Ajuste de configuracao	1
+2026-03	Ajuste de configuracao	1
+2026-03	Ajuste de configuracao	1
+2026-03	Ajuste de configuracao	1
+2026-03	Ajuste de permissao	1
+2026-03	Ajuste de permissao	1
+2026-03	Ajuste de permissao	1
+2026-03	Ajuste de valor	1
+2026-03	Ajuste de valor	1
+2026-03	Ajuste de valor	1
+2026-03	Analise / validacao	1
+2026-03	Analise / validacao	1
+2026-03	Analise / validacao	1
+2026-03	Atualizacao aplicada	1
+2026-03	Atualizacao aplicada	1
+2026-03	Atualizacao aplicada	1
+2026-03	Atualizacao aplicada	1
+2026-03	Atualizacao aplicada	1
+2026-03	Configuracao de periferico	1
+2026-03	Configuracao de periferico	1
+2026-03	Configuracao de periferico	1
+2026-03	Configuracao de periferico	1
+2026-03	Configuracao de periferico	1
+2026-03	Direcionamento para area responsavel	1
+2026-03	Em atendimento / sem solucao registrada	1
+2026-03	Em atendimento / sem solucao registrada	1
+2026-03	Em atendimento / sem solucao registrada	1
+2026-03	Em atendimento / sem solucao registrada	1
+2026-03	Entrega ou substituicao de item	1
+2026-03	Entrega ou substituicao de item	1
+2026-03	Entrega ou substituicao de item	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Fechamento sem detalhamento tecnico	1
+2026-03	Informacao insuficiente	1
+2026-03	Informacao insuficiente	1
+2026-03	Informacao insuficiente	1
+2026-03	Informacao insuficiente	1
+2026-03	Informacao insuficiente	1
+2026-03	Manutencao preventiva de equipamento	1
+2026-03	Orientacao ao usuario	1
+2026-03	Orientacao ao usuario	1
+2026-03	Orientacao ao usuario	1
+2026-03	Orientacao ao usuario	1
+2026-03	Orientacao ao usuario	1
+2026-03	Orientacao ao usuario	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Reconexao / restabelecimento	1
+2026-03	Regeneracao de boleto	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Regularizacao de acordo / negociacao	1
+2026-03	Reset de senha / desbloqueio	1
+2026-03	Reset de senha / desbloqueio	1
+2026-03	Sem falha identificada	1
+2026-03	Sem falha identificada	1
+2026-03	Sem falha identificada	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Acordo / Proposta	1
+2026-03	Sem registro de solucao - Aplicativo / Software	1
+2026-03	Sem registro de solucao - Hardware	1
+2026-03	Sem registro de solucao - Hardware	1
+2026-03	Sem registro de solucao - Protheus / Flex	1
+2026-03	Troca por defeito	1
+2026-03	Troca por defeito	1
+2026-03	Troca por defeito	1
+2026-03	Troca por defeito	1
+2026-03	Troca por defeito	1
+2026-04	Ajuste de configuracao	5
+2026-04	Regularizacao de acordo / negociacao	5
+2026-04	Ajuste de configuracao	4
+2026-04	Reconexao / restabelecimento	4
+2026-04	Regularizacao de acordo / negociacao	4
+2026-04	Regularizacao de acordo / negociacao	4
+2026-04	Aberto incorretamente	3
+2026-04	Aberto incorretamente	3
+2026-04	Ajuste de configuracao	3
+2026-04	Ajuste de configuracao	3
+2026-04	Ajuste de configuracao	3
+2026-04	Ajuste de configuracao	3
+2026-04	Ajuste de permissao	3
+2026-04	Criacao de acesso	3
+2026-04	Em atendimento / sem solucao registrada	3
+2026-04	Entrega ou substituicao de item	3
+2026-04	Fechamento sem detalhamento tecnico	3
+2026-04	Reconexao / restabelecimento	3
+2026-04	Regularizacao de acordo / negociacao	3
+2026-04	Aberto incorretamente	2
+2026-04	Aberto incorretamente	2
+2026-04	Acionamento de terceiro	2
+2026-04	Aguardando prazo externo	2
+2026-04	Ajuste de comunicacao / campanha	2
+2026-04	Ajuste de configuracao	2
+2026-04	Ajuste de configuracao	2
+2026-04	Ajuste de configuracao	2
+2026-04	Ajuste de configuracao	2
+2026-04	Ajuste de configuracao	2
+2026-04	Criacao de acesso	2
+2026-04	Entrega ou substituicao de item	2
+2026-04	Entrega ou substituicao de item	2
+2026-04	Informacao insuficiente	2
+2026-04	Orientacao ao usuario	2
+2026-04	Orientacao ao usuario	2
+2026-04	Orientacao ao usuario	2
+2026-04	Orientacao ao usuario	2
+2026-04	Orientacao ao usuario	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Reconexao / restabelecimento	2
+2026-04	Regularizacao de acordo / negociacao	2
+2026-04	Regularizacao de acordo / negociacao	2
+2026-04	Troca por defeito	2
+2026-04	Troca por defeito	2
+2026-04	Aberto incorretamente	1
+2026-04	Aberto incorretamente	1
+2026-04	Aberto incorretamente	1
+2026-04	Aberto incorretamente	1
+2026-04	Aberto incorretamente	1
+2026-04	Acionamento de terceiro	1
+2026-04	Aguardando prazo externo	1
+2026-04	Aguardando prazo externo	1
+2026-04	Aguardando prazo externo	1
+2026-04	Aguardando prazo externo	1
+2026-04	Aguardando prazo externo	1
+2026-04	Ajuste de API / integracao	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de comunicacao / campanha	1
+2026-04	Ajuste de configuracao	1
+2026-04	Ajuste de configuracao	1
+2026-04	Ajuste de configuracao	1
+2026-04	Ajuste de configuracao	1
+2026-04	Ajuste de configuracao	1
+2026-04	Ajuste de permissao	1
+2026-04	Ajuste de permissao	1
+2026-04	Ajuste de permissao	1
+2026-04	Ajuste de permissao	1
+2026-04	Ajuste de permissao	1
+2026-04	Ajuste de valor	1
+2026-04	Analise / validacao	1
+2026-04	Analise / validacao	1
+2026-04	Analise / validacao	1
+2026-04	Analise / validacao	1
+2026-04	Atualizacao aplicada	1
+2026-04	Atualizacao aplicada	1
+2026-04	Atualizacao aplicada	1
+2026-04	Atualizacao aplicada	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Configuracao de periferico	1
+2026-04	Criacao de acesso	1
+2026-04	Criacao de acesso	1
+2026-04	Criacao de acesso	1
+2026-04	Direcionamento para area responsavel	1
+2026-04	Direcionamento para area responsavel	1
+2026-04	Direcionamento para area responsavel	1
+2026-04	Em atendimento / sem solucao registrada	1
+2026-04	Em atendimento / sem solucao registrada	1
+2026-04	Em atendimento / sem solucao registrada	1
+2026-04	Entrega ou substituicao de item	1
+2026-04	Entrega ou substituicao de item	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Fechamento sem detalhamento tecnico	1
+2026-04	Informacao insuficiente	1
+2026-04	Informacao insuficiente	1
+2026-04	Informacao insuficiente	1
+2026-04	Instalacao / atualizacao de software	1
+2026-04	Manutencao preventiva de equipamento	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Orientacao ao usuario	1
+2026-04	Reconexao / restabelecimento	1
+2026-04	Reconexao / restabelecimento	1
+2026-04	Reconexao / restabelecimento	1
+2026-04	Reconexao / restabelecimento	1
+2026-04	Reconexao / restabelecimento	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Regularizacao de acordo / negociacao	1
+2026-04	Reset de senha / desbloqueio	1
+2026-04	Reset de senha / desbloqueio	1
+2026-04	Reset de senha / desbloqueio	1
+2026-04	Sem falha identificada	1
+2026-04	Sem falha identificada	1
+2026-04	Sem falha identificada	1
+2026-04	Sem registro de solucao - WhatsApp / SVV	1
+2026-04	Troca por defeito	1
+2026-04	Troca por defeito	1
+2026-04	Troca por defeito	1
+2026-04	Troca por defeito	1
+2026-05	Ajuste de configuracao	4
+2026-05	Em atendimento / sem solucao registrada	4
+2026-05	Ajuste de configuracao	3
+2026-05	Ajuste de configuracao	3
+2026-05	Encerrado sem interacao	3
+2026-05	Reconexao / restabelecimento	3
+2026-05	Ajuste de configuracao	2
+2026-05	Ajuste de configuracao	2
+2026-05	Ajuste de permissao	2
+2026-05	Criacao de acesso	2
+2026-05	Em atendimento / sem solucao registrada	2
+2026-05	Encerrado sem interacao	2
+2026-05	Entrega ou substituicao de item	2
+2026-05	Instalacao / atualizacao de software	2
+2026-05	Reconexao / restabelecimento	2
+2026-05	Reconexao / restabelecimento	2
+2026-05	Troca por defeito	2
+2026-05	Troca por defeito	2
+2026-05	Acionamento de terceiro	1
+2026-05	Aguardando prazo externo	1
+2026-05	Aguardando prazo externo	1
+2026-05	Ajuste de comunicacao / campanha	1
+2026-05	Ajuste de comunicacao / campanha	1
+2026-05	Ajuste de permissao	1
+2026-05	Ajuste de permissao	1
+2026-05	Analise / validacao	1
+2026-05	Configuracao de periferico	1
+2026-05	Configuracao de periferico	1
+2026-05	Configuracao de periferico	1
+2026-05	Criacao de acesso	1
+2026-05	Em atendimento / sem solucao registrada	1
+2026-05	Em atendimento / sem solucao registrada	1
+2026-05	Fechamento sem detalhamento tecnico	1
+2026-05	Instalacao / atualizacao de software	1
+2026-05	Reconexao / restabelecimento	1
+2026-05	Regularizacao de acordo / negociacao	1
+2026-05	Sem falha identificada	1
+2026-05	Sem falha identificada	1
+2026-05	Sem registro de solucao - Acordo / Proposta	1
+2026-05	Sem registro de solucao - Protheus / Flex	1
+2026-05	Troca por defeito	1
+---SPLIT---
+ano_mes	nome_categoria	quantidade
+2025-06	Triagem > Sistema > Acordo / Proposta	13
+2025-06	Triagem > Sistema > Erro	13
+2025-06	Triagem > Sistema > Acordo / Proposta	12
+2025-06	Triagem > Sistema > Acordo / Proposta	10
+2025-06	Triagem > Sistema > Acordo / Proposta	10
+2025-06	Triagem > Sistema > Acordo / Proposta	9
+2025-06	Triagem > Sistema > Erro	9
+2025-06	Triagem > Sistema > Erro	7
+2025-06	Triagem > Sistema > Erro	6
+2025-06	Triagem > Sistema > Erro	5
+2025-06	Triagem > Acesso > E-mail	2
+2025-06	Triagem > Administrativo > Ajuste de valor	1
+2025-06	Triagem > Administrativo > Solicitacao	1
+2025-06	Triagem > Administrativo > Solicitacao	1
+2025-06	Triagem > Administrativo > Solicitacao	1
+2025-06	Triagem > Hardware > Erro	1
+2025-06	Triagem > Sistema > Acordo / Proposta	1
+2025-06	Triagem > Sistema > API	1
+2025-06	Triagem > Sistema > API	1
+2025-06	Triagem > Sistema > Boleto	1
+2025-06	Triagem > Sistema > Erro	1
+2025-06	Triagem > Sistema > Erro	1
+2025-06	Triagem > Sistema > Regra	1
+2025-07	Triagem > Sistema > Acordo / Proposta	14
+2025-07	Triagem > Sistema > Acordo / Proposta	9
+2025-07	Triagem > Sistema > Acordo / Proposta	8
+2025-07	Triagem > Sistema > Acordo / Proposta	8
+2025-07	Triagem > Sistema > Acordo / Proposta	7
+2025-07	Triagem > Sistema > Acordo / Proposta	7
+2025-07	Triagem > Sistema > Erro	7
+2025-07	Triagem > Sistema > Erro	7
+2025-07	Triagem > Sistema > Acordo / Proposta	6
+2025-07	Triagem > Sistema > Acordo / Proposta	6
+2025-07	Triagem > Sistema > Acordo / Proposta	5
+2025-07	Triagem > Sistema > Acordo / Proposta	5
+2025-07	Triagem > Sistema > Acordo / Proposta	4
+2025-07	Triagem > Sistema > Acordo / Proposta	4
+2025-07	Triagem > Sistema > Acordo / Proposta	4
+2025-07	Triagem > Sistema > Erro	4
+2025-07	Triagem > Sistema > Erro	4
+2025-07	Triagem > Sistema > Acordo / Proposta	3
+2025-07	Triagem > Sistema > Acordo / Proposta	3
+2025-07	Triagem > Sistema > Acordo / Proposta	3
+2025-07	Triagem > Sistema > Acordo / Proposta	3
+2025-07	Triagem > Sistema > Acordo / Proposta	3
+2025-07	Triagem > Sistema > Erro	3
+2025-07	Triagem > Sistema > Erro	3
+2025-07	Triagem > Sistema > Erro	3
+2025-07	Triagem > Sistema > Erro	3
+2025-07	Triagem > Acesso > Recupera	2
+2025-07	Triagem > Sistema > Acordo / Proposta	2
+2025-07	Triagem > Sistema > Acordo / Proposta	2
+2025-07	Triagem > Sistema > API	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Sistema > Erro	2
+2025-07	Triagem > Acesso > E-mail	1
+2025-07	Triagem > Rede > Internet	1
+2025-07	Triagem > Sistema > Acordo / Proposta	1
+2025-07	Triagem > Sistema > Boleto	1
+2025-07	Triagem > Sistema > Erro	1
+2025-07	Triagem > Sistema > Erro	1
+2025-07	Triagem > Sistema > Erro	1
+2025-07	Triagem > Sistema > Negociacao	1
+2025-07	Triagem > Sistema > Protheus / Flex	1
+2025-07	Triagem > Sistema > Protheus / Flex	1
+2025-07	Triagem > Sistema > Recupera	1
+2025-07	Triagem > Sistema > Regra	1
+2025-07	Triagem > Sistema > Regra	1
+2025-08	Triagem > Sistema > Acordo / Proposta	7
+2025-08	Triagem > Sistema > Acordo / Proposta	6
+2025-08	Triagem > Sistema > Acordo / Proposta	6
+2025-08	Triagem > Sistema > Acordo / Proposta	4
+2025-08	Triagem > Sistema > Acordo / Proposta	4
+2025-08	Triagem > Sistema > Acordo / Proposta	4
+2025-08	Triagem > Sistema > Erro	4
+2025-08	Triagem > Sistema > Acordo / Proposta	3
+2025-08	Triagem > Sistema > Acordo / Proposta	3
+2025-08	Triagem > Sistema > Acordo / Proposta	3
+2025-08	Triagem > Sistema > Acordo / Proposta	3
+2025-08	Triagem > Sistema > Erro	3
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Acordo / Proposta	2
+2025-08	Triagem > Sistema > Erro	2
+2025-08	Triagem > Sistema > Erro	2
+2025-08	Triagem > Sistema > Erro	2
+2025-08	Triagem > Sistema > Erro	2
+2025-08	Triagem > Acesso > E-mail	1
+2025-08	Triagem > Administrativo > Ajuste de valor	1
+2025-08	Triagem > Hardware > Mouse	1
+2025-08	Triagem > Rede > Chip	1
+2025-08	Triagem > Rede > Chip	1
+2025-08	Triagem > Sistema > Acordo / Proposta	1
+2025-08	Triagem > Sistema > Acordo / Proposta	1
+2025-08	Triagem > Sistema > Acordo / Proposta	1
+2025-08	Triagem > Sistema > Acordo / Proposta	1
+2025-08	Triagem > Sistema > Acordo / Proposta	1
+2025-08	Triagem > Sistema > API	1
+2025-08	Triagem > Sistema > Boleto	1
+2025-08	Triagem > Sistema > Boleto	1
+2025-08	Triagem > Sistema > Boleto	1
+2025-08	Triagem > Sistema > Boleto	1
+2025-08	Triagem > Sistema > Boleto	1
+2025-08	Triagem > Sistema > Cadastro / Base	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Erro	1
+2025-08	Triagem > Sistema > Negociacao	1
+2025-08	Triagem > Sistema > Negociacao	1
+2025-08	Triagem > Sistema > Recupera	1
+2025-08	Triagem > Sistema > Regra	1
+2025-08	Triagem > Sistema > WhatsApp / SVV	1
+2025-09	Triagem > Sistema > Acordo / Proposta	9
+2025-09	Triagem > Sistema > Acordo / Proposta	7
+2025-09	Triagem > Sistema > Acordo / Proposta	6
+2025-09	Triagem > Sistema > Acordo / Proposta	6
+2025-09	Triagem > Sistema > Acordo / Proposta	6
+2025-09	Triagem > Sistema > Acordo / Proposta	6
+2025-09	Triagem > Sistema > Acordo / Proposta	5
+2025-09	Triagem > Sistema > Acordo / Proposta	5
+2025-09	Triagem > Sistema > Acordo / Proposta	5
+2025-09	Triagem > Sistema > Acordo / Proposta	5
+2025-09	Triagem > Sistema > Acordo / Proposta	5
+2025-09	Triagem > Sistema > Acordo / Proposta	4
+2025-09	Triagem > Sistema > Acordo / Proposta	4
+2025-09	Triagem > Sistema > Acordo / Proposta	4
+2025-09	Triagem > Sistema > Negociacao	4
+2025-09	Triagem > Sistema > Acordo / Proposta	3
+2025-09	Triagem > Sistema > Acordo / Proposta	3
+2025-09	Triagem > Sistema > Acordo / Proposta	2
+2025-09	Triagem > Sistema > Acordo / Proposta	2
+2025-09	Triagem > Sistema > Erro	2
+2025-09	Triagem > Sistema > Erro	2
+2025-09	Triagem > Sistema > Negociacao	2
+2025-09	Triagem > Comunicacao > Audio	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Acordo / Proposta	1
+2025-09	Triagem > Sistema > Boleto	1
+2025-09	Triagem > Sistema > Boleto	1
+2025-09	Triagem > Sistema > Cadastro / Base	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Erro	1
+2025-09	Triagem > Sistema > Negociacao	1
+2025-09	Triagem > Sistema > Negociacao	1
+2025-09	Triagem > Sistema > Negociacao	1
+2025-09	Triagem > Sistema > Negociacao	1
+2025-09	Triagem > Sistema > Recupera	1
+2025-09	Triagem > Sistema > WhatsApp / SVV	1
+2025-10	Triagem > Sistema > Acordo / Proposta	11
+2025-10	Triagem > Sistema > Acordo / Proposta	11
+2025-10	Triagem > Sistema > Acordo / Proposta	10
+2025-10	Triagem > Sistema > Acordo / Proposta	10
+2025-10	Triagem > Sistema > Acordo / Proposta	6
+2025-10	Triagem > Sistema > Acordo / Proposta	6
+2025-10	Triagem > Sistema > Acordo / Proposta	6
+2025-10	Triagem > Sistema > Acordo / Proposta	6
+2025-10	Triagem > Sistema > Acordo / Proposta	6
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Acordo / Proposta	5
+2025-10	Triagem > Sistema > Erro	5
+2025-10	Triagem > Sistema > Acordo / Proposta	4
+2025-10	Triagem > Sistema > Acordo / Proposta	4
+2025-10	Triagem > Sistema > Acordo / Proposta	4
+2025-10	Triagem > Sistema > Acordo / Proposta	3
+2025-10	Triagem > Sistema > Acordo / Proposta	3
+2025-10	Triagem > Sistema > Acordo / Proposta	3
+2025-10	Triagem > Sistema > Erro	3
+2025-10	Triagem > Sistema > Erro	3
+2025-10	Triagem > Sistema > Erro	3
+2025-10	Triagem > Rede > Chip	2
+2025-10	Triagem > Rede > Chip	2
+2025-10	Triagem > Sistema > Acordo / Proposta	2
+2025-10	Triagem > Sistema > Acordo / Proposta	2
+2025-10	Triagem > Sistema > Cadastro / Base	2
+2025-10	Triagem > Sistema > Cadastro / Base	2
+2025-10	Triagem > Sistema > Erro	2
+2025-10	Triagem > Sistema > Erro	2
+2025-10	Triagem > Sistema > Erro	2
+2025-10	Triagem > Sistema > Erro	2
+2025-10	Triagem > Sistema > Erro	2
+2025-10	Triagem > Sistema > Negociacao	2
+2025-10	Triagem > Acesso > E-mail	1
+2025-10	Triagem > Comunicacao > Audio	1
+2025-10	Triagem > Hardware > Erro	1
+2025-10	Triagem > Hardware > Headset	1
+2025-10	Triagem > Hardware > Headset	1
+2025-10	Triagem > Hardware > Headset	1
+2025-10	Triagem > Hardware > Teclado	1
+2025-10	Triagem > Rede > Chip	1
+2025-10	Triagem > Rede > Chip	1
+2025-10	Triagem > Rede > Chip	1
+2025-10	Triagem > Rede > Chip	1
+2025-10	Triagem > Rede > Chip	1
+2025-10	Triagem > Rede > Internet	1
+2025-10	Triagem > Rede > Internet	1
+2025-10	Triagem > Sistema > Acordo / Proposta	1
+2025-10	Triagem > Sistema > Acordo / Proposta	1
+2025-10	Triagem > Sistema > Acordo / Proposta	1
+2025-10	Triagem > Sistema > API	1
+2025-10	Triagem > Sistema > Boleto	1
+2025-10	Triagem > Sistema > Cadastro / Base	1
+2025-10	Triagem > Sistema > Cadastro / Base	1
+2025-10	Triagem > Sistema > Cadastro / Base	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Erro	1
+2025-10	Triagem > Sistema > Negociacao	1
+2025-10	Triagem > Sistema > Protheus / Flex	1
+2025-10	Triagem > Sistema > Protheus / Flex	1
+2025-10	Triagem > Sistema > Recupera	1
+2025-10	Triagem > Sistema > Recupera	1
+2025-10	Triagem > Sistema > WhatsApp / SVV	1
+2025-10	Triagem > Sistema > WhatsApp / SVV	1
+2025-10	Triagem > Sistema > WhatsApp / SVV	1
+2025-11	Triagem > Sistema > Acordo / Proposta	11
+2025-11	Triagem > Sistema > Acordo / Proposta	9
+2025-11	Triagem > Sistema > Acordo / Proposta	8
+2025-11	Triagem > Sistema > Acordo / Proposta	8
+2025-11	Triagem > Sistema > Acordo / Proposta	8
+2025-11	Triagem > Sistema > Acordo / Proposta	8
+2025-11	Triagem > Sistema > Acordo / Proposta	8
+2025-11	Triagem > Sistema > Acordo / Proposta	7
+2025-11	Triagem > Sistema > Acordo / Proposta	7
+2025-11	Triagem > Sistema > Acordo / Proposta	7
+2025-11	Triagem > Sistema > Acordo / Proposta	6
+2025-11	Triagem > Sistema > Acordo / Proposta	6
+2025-11	Triagem > Sistema > Acordo / Proposta	6
+2025-11	Triagem > Sistema > Acordo / Proposta	6
+2025-11	Triagem > Sistema > Acordo / Proposta	5
+2025-11	Triagem > Sistema > Acordo / Proposta	4
+2025-11	Triagem > Sistema > Acordo / Proposta	4
+2025-11	Triagem > Sistema > Acordo / Proposta	4
+2025-11	Triagem > Sistema > Erro	4
+2025-11	Triagem > Sistema > Negociacao	3
+2025-11	Triagem > Hardware > Headset	2
+2025-11	Triagem > Rede > Chip	2
+2025-11	Triagem > Sistema > Acordo / Proposta	2
+2025-11	Triagem > Sistema > Boleto	2
+2025-11	Triagem > Sistema > Erro	2
+2025-11	Triagem > Sistema > Erro	2
+2025-11	Triagem > Sistema > Erro	2
+2025-11	Triagem > Sistema > Erro	2
+2025-11	Triagem > Sistema > Negociacao	2
+2025-11	Triagem > Acesso > E-mail	1
+2025-11	Triagem > Acesso > E-mail	1
+2025-11	Triagem > Comunicacao > Ligacao	1
+2025-11	Triagem > Hardware > Headset	1
+2025-11	Triagem > Hardware > Lentidao	1
+2025-11	Triagem > Hardware > Monitor	1
+2025-11	Triagem > Hardware > Teclado	1
+2025-11	Triagem > Rede > Chip	1
+2025-11	Triagem > Rede > Chip	1
+2025-11	Triagem > Rede > Chip	1
+2025-11	Triagem > Rede > Chip	1
+2025-11	Triagem > Rede > Chip	1
+2025-11	Triagem > Rede > Internet	1
+2025-11	Triagem > Sistema > Acordo / Proposta	1
+2025-11	Triagem > Sistema > Acordo / Proposta	1
+2025-11	Triagem > Sistema > Boleto	1
+2025-11	Triagem > Sistema > Boleto	1
+2025-11	Triagem > Sistema > Boleto	1
+2025-11	Triagem > Sistema > Cadastro / Base	1
+2025-11	Triagem > Sistema > Cadastro / Base	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Erro	1
+2025-11	Triagem > Sistema > Negociacao	1
+2025-11	Triagem > Sistema > Protheus / Flex	1
+2025-11	Triagem > Sistema > Recupera	1
+2025-11	Triagem > Sistema > WhatsApp / SVV	1
+2025-12	Triagem > Sistema > Acordo / Proposta	9
+2025-12	Triagem > Sistema > Acordo / Proposta	7
+2025-12	Triagem > Sistema > Acordo / Proposta	7
+2025-12	Triagem > Sistema > Acordo / Proposta	7
+2025-12	Triagem > Sistema > Acordo / Proposta	6
+2025-12	Triagem > Sistema > Acordo / Proposta	6
+2025-12	Triagem > Sistema > Acordo / Proposta	6
+2025-12	Triagem > Sistema > Acordo / Proposta	5
+2025-12	Triagem > Sistema > Acordo / Proposta	5
+2025-12	Triagem > Sistema > Acordo / Proposta	5
+2025-12	Triagem > Sistema > Acordo / Proposta	4
+2025-12	Triagem > Sistema > Acordo / Proposta	4
+2025-12	Triagem > Sistema > Acordo / Proposta	4
+2025-12	Triagem > Sistema > Acordo / Proposta	4
+2025-12	Triagem > Sistema > Erro	4
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Sistema > Acordo / Proposta	3
+2025-12	Triagem > Rede > Chip	2
+2025-12	Triagem > Sistema > Acordo / Proposta	2
+2025-12	Triagem > Sistema > Acordo / Proposta	2
+2025-12	Triagem > Sistema > Erro	2
+2025-12	Triagem > Sistema > Erro	2
+2025-12	Triagem > Sistema > Erro	2
+2025-12	Triagem > Sistema > Erro	2
+2025-12	Triagem > Sistema > Negociacao	2
+2025-12	Triagem > Acesso > E-mail	1
+2025-12	Triagem > Administrativo > Solicitacao	1
+2025-12	Triagem > Comunicacao > Ligacao	1
+2025-12	Triagem > Hardware > Headset	1
+2025-12	Triagem > Rede > Chip	1
+2025-12	Triagem > Rede > Chip	1
+2025-12	Triagem > Sistema > Acordo / Proposta	1
+2025-12	Triagem > Sistema > Acordo / Proposta	1
+2025-12	Triagem > Sistema > Cadastro / Base	1
+2025-12	Triagem > Sistema > Cadastro / Base	1
+2025-12	Triagem > Sistema > Cadastro / Base	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Erro	1
+2025-12	Triagem > Sistema > Negociacao	1
+2025-12	Triagem > Sistema > Negociacao	1
+2025-12	Triagem > Sistema > Negociacao	1
+2025-12	Triagem > Sistema > Recupera	1
+2025-12	Triagem > Sistema > Recupera	1
+2025-12	Triagem > Sistema > Recupera	1
+2025-12	Triagem > Sistema > Recupera	1
+2025-12	Triagem > Sistema > Regra	1
+2026-01	Triagem > Sistema > Acordo / Proposta	12
+2026-01	Triagem > Sistema > Acordo / Proposta	11
+2026-01	Triagem > Sistema > Acordo / Proposta	10
+2026-01	Triagem > Sistema > Acordo / Proposta	9
+2026-01	Triagem > Sistema > Acordo / Proposta	9
+2026-01	Triagem > Sistema > Acordo / Proposta	8
+2026-01	Triagem > Sistema > Acordo / Proposta	7
+2026-01	Triagem > Sistema > Acordo / Proposta	7
+2026-01	Triagem > Sistema > Acordo / Proposta	7
+2026-01	Triagem > Sistema > Acordo / Proposta	7
+2026-01	Triagem > Sistema > Acordo / Proposta	7
+2026-01	Triagem > Sistema > Acordo / Proposta	5
+2026-01	Triagem > Sistema > Acordo / Proposta	5
+2026-01	Triagem > Sistema > Acordo / Proposta	5
+2026-01	Triagem > Sistema > Acordo / Proposta	5
+2026-01	Triagem > Sistema > Acordo / Proposta	3
+2026-01	Triagem > Sistema > Acordo / Proposta	3
+2026-01	Triagem > Sistema > Erro	3
+2026-01	Triagem > Sistema > Acordo / Proposta	2
+2026-01	Triagem > Sistema > Acordo / Proposta	2
+2026-01	Triagem > Sistema > Erro	2
+2026-01	Triagem > Sistema > Erro	2
+2026-01	Triagem > Sistema > Negociacao	2
+2026-01	Triagem > Comunicacao > Audio	1
+2026-01	Triagem > Hardware > Headset	1
+2026-01	Triagem > Hardware > Headset	1
+2026-01	Triagem > Hardware > Teclado	1
+2026-01	Triagem > Rede > Chip	1
+2026-01	Triagem > Rede > Chip	1
+2026-01	Triagem > Rede > Chip	1
+2026-01	Triagem > Rede > Chip	1
+2026-01	Triagem > Rede > Chip	1
+2026-01	Triagem > Sistema > Acordo / Proposta	1
+2026-01	Triagem > Sistema > Acordo / Proposta	1
+2026-01	Triagem > Sistema > Acordo / Proposta	1
+2026-01	Triagem > Sistema > Acordo / Proposta	1
+2026-01	Triagem > Sistema > Boleto	1
+2026-01	Triagem > Sistema > Boleto	1
+2026-01	Triagem > Sistema > Cadastro / Base	1
+2026-01	Triagem > Sistema > Erro	1
+2026-01	Triagem > Sistema > Erro	1
+2026-01	Triagem > Sistema > Erro	1
+2026-01	Triagem > Sistema > Erro	1
+2026-01	Triagem > Sistema > Erro	1
+2026-01	Triagem > Sistema > Negociacao	1
+2026-01	Triagem > Sistema > Negociacao	1
+2026-01	Triagem > Sistema > Negociacao	1
+2026-01	Triagem > Sistema > Recupera	1
+2026-01	Triagem > Sistema > Regra	1
+2026-01	Triagem > Sistema > WhatsApp / SVV	1
+2026-01	Triagem > Sistema > WhatsApp / SVV	1
+2026-02	Triagem > Sistema > Acordo / Proposta	17
+2026-02	Triagem > Sistema > Negociacao	11
+2026-02	Triagem > Sistema > Acordo / Proposta	9
+2026-02	Triagem > Sistema > Acordo / Proposta	9
+2026-02	Triagem > Sistema > Acordo / Proposta	9
+2026-02	Triagem > Sistema > Acordo / Proposta	8
+2026-02	Triagem > Sistema > Acordo / Proposta	8
+2026-02	Triagem > Sistema > Acordo / Proposta	6
+2026-02	Triagem > Sistema > Acordo / Proposta	6
+2026-02	Triagem > Sistema > Acordo / Proposta	5
+2026-02	Triagem > Sistema > Acordo / Proposta	5
+2026-02	Triagem > Sistema > Acordo / Proposta	4
+2026-02	Triagem > Sistema > Erro	4
+2026-02	Triagem > Sistema > Negociacao	4
+2026-02	Triagem > Sistema > Acordo / Proposta	3
+2026-02	Triagem > Sistema > Acordo / Proposta	3
+2026-02	Triagem > Sistema > Acordo / Proposta	3
+2026-02	Triagem > Sistema > Acordo / Proposta	3
+2026-02	Triagem > Sistema > Erro	3
+2026-02	Triagem > Sistema > Erro	3
+2026-02	Triagem > Sistema > Negociacao	3
+2026-02	Triagem > Sistema > Acordo / Proposta	2
+2026-02	Triagem > Sistema > Acordo / Proposta	2
+2026-02	Triagem > Sistema > API	2
+2026-02	Triagem > Sistema > Cadastro / Base	2
+2026-02	Triagem > Sistema > Erro	2
+2026-02	Triagem > Sistema > Erro	2
+2026-02	Triagem > Sistema > Erro	2
+2026-02	Triagem > Sistema > Erro	2
+2026-02	Triagem > Sistema > Erro	2
+2026-02	Triagem > Sistema > Protheus / Flex	2
+2026-02	Triagem > Acesso > E-mail	1
+2026-02	Triagem > Acesso > Permissao	1
+2026-02	Triagem > Acesso > Recupera	1
+2026-02	Triagem > Acesso > Reset de senha	1
+2026-02	Triagem > Administrativo > Ajuste de valor	1
+2026-02	Triagem > Administrativo > Ajuste de valor	1
+2026-02	Triagem > Administrativo > Solicitacao	1
+2026-02	Triagem > Comunicacao > Ligacao	1
+2026-02	Triagem > Hardware > Headset	1
+2026-02	Triagem > Hardware > Teclado	1
+2026-02	Triagem > Rede > Chip	1
+2026-02	Triagem > Rede > Chip	1
+2026-02	Triagem > Rede > Chip	1
+2026-02	Triagem > Rede > Chip	1
+2026-02	Triagem > Rede > Internet	1
+2026-02	Triagem > Sistema > Acordo / Proposta	1
+2026-02	Triagem > Sistema > Boleto	1
+2026-02	Triagem > Sistema > Cadastro / Base	1
+2026-02	Triagem > Sistema > Cadastro / Base	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Erro	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Negociacao	1
+2026-02	Triagem > Sistema > Protheus / Flex	1
+2026-02	Triagem > Sistema > Protheus / Flex	1
+2026-02	Triagem > Sistema > Protheus / Flex	1
+2026-02	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	13
+2026-03	Triagem > Sistema > Acordo / Proposta	11
+2026-03	Triagem > Administrativo > Solicitacao	9
+2026-03	Triagem > Sistema > Acordo / Proposta	9
+2026-03	Triagem > Sistema > Negociacao	7
+2026-03	Triagem > Administrativo > Solicitacao	6
+2026-03	Triagem > Sistema > Acordo / Proposta	6
+2026-03	Triagem > Sistema > Protheus / Flex	6
+2026-03	Triagem > Administrativo > Ajuste de valor	5
+2026-03	Triagem > Administrativo > Solicitacao	5
+2026-03	Triagem > Acesso > E-mail	4
+2026-03	Triagem > Administrativo > Solicitacao	4
+2026-03	Triagem > Sistema > Acordo / Proposta	4
+2026-03	Triagem > Sistema > Acordo / Proposta	4
+2026-03	Triagem > Sistema > Erro	4
+2026-03	Triagem > Sistema > Negociacao	4
+2026-03	Triagem > Sistema > Protheus / Flex	4
+2026-03	Triagem > Sistema > Protheus / Flex	4
+2026-03	Triagem > Acesso > E-mail	3
+2026-03	Triagem > Administrativo > Ajuste de valor	3
+2026-03	Triagem > Administrativo > Ajuste de valor	3
+2026-03	Triagem > Administrativo > Solicitacao	3
+2026-03	Triagem > Administrativo > Solicitacao	3
+2026-03	Triagem > Rede > Chip	3
+2026-03	Triagem > Sistema > Acordo / Proposta	3
+2026-03	Triagem > Sistema > API	3
+2026-03	Triagem > Sistema > API	3
+2026-03	Triagem > Sistema > Aplicativo / Software	3
+2026-03	Triagem > Sistema > Aplicativo / Software	3
+2026-03	Triagem > Sistema > Erro	3
+2026-03	Triagem > Sistema > Negociacao	3
+2026-03	Triagem > Sistema > Negociacao	3
+2026-03	Triagem > Sistema > Negociacao	3
+2026-03	Triagem > Sistema > Negociacao	3
+2026-03	Triagem > Sistema > WhatsApp / SVV	3
+2026-03	Triagem > Sistema > WhatsApp / SVV	3
+2026-03	Triagem > Acesso > E-mail	2
+2026-03	Triagem > Acesso > E-mail	2
+2026-03	Triagem > Acesso > Permissao	2
+2026-03	Triagem > Acesso > Reset de senha	2
+2026-03	Triagem > Administrativo > Ajuste de valor	2
+2026-03	Triagem > Administrativo > Solicitacao	2
+2026-03	Triagem > Administrativo > Solicitacao	2
+2026-03	Triagem > Administrativo > Solicitacao	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Erro	2
+2026-03	Triagem > Hardware > Headset	2
+2026-03	Triagem > Hardware > Headset	2
+2026-03	Triagem > Hardware > Headset	2
+2026-03	Triagem > Hardware > Headset	2
+2026-03	Triagem > Hardware > Headset	2
+2026-03	Triagem > Hardware > Teclado	2
+2026-03	Triagem > Rede > Chip	2
+2026-03	Triagem > Rede > Internet	2
+2026-03	Triagem > Rede > Portal / Site	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Acordo / Proposta	2
+2026-03	Triagem > Sistema > Aplicativo / Software	2
+2026-03	Triagem > Sistema > Aplicativo / Software	2
+2026-03	Triagem > Sistema > Aplicativo / Software	2
+2026-03	Triagem > Sistema > Aplicativo / Software	2
+2026-03	Triagem > Sistema > Erro	2
+2026-03	Triagem > Sistema > Negociacao	2
+2026-03	Triagem > Sistema > Negociacao	2
+2026-03	Triagem > Sistema > Negociacao	2
+2026-03	Triagem > Sistema > Protheus / Flex	2
+2026-03	Triagem > Sistema > Protheus / Flex	2
+2026-03	Triagem > Sistema > Protheus / Flex	2
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > E-mail	1
+2026-03	Triagem > Acesso > Permissao	1
+2026-03	Triagem > Acesso > Permissao	1
+2026-03	Triagem > Acesso > Recupera	1
+2026-03	Triagem > Acesso > Reset de senha	1
+2026-03	Triagem > Acesso > Reset de senha	1
+2026-03	Triagem > Administrativo > Ajuste de valor	1
+2026-03	Triagem > Administrativo > Solicitacao	1
+2026-03	Triagem > Administrativo > Solicitacao	1
+2026-03	Triagem > Comunicacao > Audio	1
+2026-03	Triagem > Comunicacao > Audio	1
+2026-03	Triagem > Hardware > Erro	1
+2026-03	Triagem > Hardware > Erro	1
+2026-03	Triagem > Hardware > Erro	1
+2026-03	Triagem > Hardware > Erro	1
+2026-03	Triagem > Hardware > Headset	1
+2026-03	Triagem > Hardware > Headset	1
+2026-03	Triagem > Hardware > Headset	1
+2026-03	Triagem > Hardware > Headset	1
+2026-03	Triagem > Hardware > Impressora	1
+2026-03	Triagem > Hardware > Impressora	1
+2026-03	Triagem > Hardware > Monitor	1
+2026-03	Triagem > Hardware > Monitor	1
+2026-03	Triagem > Hardware > Monitor	1
+2026-03	Triagem > Hardware > Monitor	1
+2026-03	Triagem > Hardware > Monitor	1
+2026-03	Triagem > Rede > Chip	1
+2026-03	Triagem > Rede > Chip	1
+2026-03	Triagem > Rede > Chip	1
+2026-03	Triagem > Rede > Chip	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Internet	1
+2026-03	Triagem > Rede > Portal / Site	1
+2026-03	Triagem > Rede > Portal / Site	1
+2026-03	Triagem > Rede > Portal / Site	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > Acordo / Proposta	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > API	1
+2026-03	Triagem > Sistema > Aplicativo / Software	1
+2026-03	Triagem > Sistema > Aplicativo / Software	1
+2026-03	Triagem > Sistema > Aplicativo / Software	1
+2026-03	Triagem > Sistema > Aplicativo / Software	1
+2026-03	Triagem > Sistema > Aplicativo / Software	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Cadastro / Base	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Erro	1
+2026-03	Triagem > Sistema > Negociacao	1
+2026-03	Triagem > Sistema > Negociacao	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Protheus / Flex	1
+2026-03	Triagem > Sistema > Recupera	1
+2026-03	Triagem > Sistema > Recupera	1
+2026-03	Triagem > Sistema > Recupera	1
+2026-03	Triagem > Sistema > Recupera	1
+2026-03	Triagem > Sistema > Recupera	1
+2026-03	Triagem > Sistema > Regra	1
+2026-03	Triagem > Sistema > Regra	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-03	Triagem > Sistema > WhatsApp / SVV	1
+2026-04	Triagem > Sistema > Acordo / Proposta	8
+2026-04	Triagem > Sistema > Acordo / Proposta	5
+2026-04	Triagem > Sistema > Acordo / Proposta	5
+2026-04	Triagem > Sistema > WhatsApp / SVV	5
+2026-04	Triagem > Sistema > Acordo / Proposta	4
+2026-04	Triagem > Sistema > Acordo / Proposta	4
+2026-04	Triagem > Rede > Chip	3
+2026-04	Triagem > Rede > Chip	3
+2026-04	Triagem > Rede > Internet	3
+2026-04	Triagem > Sistema > Acordo / Proposta	3
+2026-04	Triagem > Sistema > Aplicativo / Software	3
+2026-04	Triagem > Sistema > Cadastro / Base	3
+2026-04	Triagem > Sistema > WhatsApp / SVV	3
+2026-04	Triagem > Sistema > WhatsApp / SVV	3
+2026-04	Triagem > Acesso > E-mail	2
+2026-04	Triagem > Acesso > VPN	2
+2026-04	Triagem > Administrativo > Solicitacao	2
+2026-04	Triagem > Comunicacao > Audio	2
+2026-04	Triagem > Comunicacao > E-mail	2
+2026-04	Triagem > Comunicacao > WhatsApp	2
+2026-04	Triagem > Hardware > Erro	2
+2026-04	Triagem > Hardware > Erro	2
+2026-04	Triagem > Hardware > Headset	2
+2026-04	Triagem > Hardware > Headset	2
+2026-04	Triagem > Hardware > Headset	2
+2026-04	Triagem > Rede > Chip	2
+2026-04	Triagem > Rede > Chip	2
+2026-04	Triagem > Rede > Chip	2
+2026-04	Triagem > Rede > Internet	2
+2026-04	Triagem > Rede > Portal / Site	2
+2026-04	Triagem > Sistema > Acordo / Proposta	2
+2026-04	Triagem > Sistema > Acordo / Proposta	2
+2026-04	Triagem > Sistema > Acordo / Proposta	2
+2026-04	Triagem > Sistema > Aplicativo / Software	2
+2026-04	Triagem > Sistema > Cadastro / Base	2
+2026-04	Triagem > Sistema > Protheus / Flex	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Sistema > WhatsApp / SVV	2
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > Criacao	1
+2026-04	Triagem > Acesso > E-mail	1
+2026-04	Triagem > Acesso > E-mail	1
+2026-04	Triagem > Acesso > Permissao	1
+2026-04	Triagem > Acesso > Permissao	1
+2026-04	Triagem > Acesso > Reset de senha	1
+2026-04	Triagem > Acesso > Reset de senha	1
+2026-04	Triagem > Acesso > Reset de senha	1
+2026-04	Triagem > Acesso > Reset de senha	1
+2026-04	Triagem > Acesso > Reset de senha	1
+2026-04	Triagem > Acesso > VPN	1
+2026-04	Triagem > Acesso > VPN	1
+2026-04	Triagem > Administrativo > Ajuste de valor	1
+2026-04	Triagem > Administrativo > Ajuste de valor	1
+2026-04	Triagem > Administrativo > Ajuste de valor	1
+2026-04	Triagem > Administrativo > Solicitacao	1
+2026-04	Triagem > Administrativo > Solicitacao	1
+2026-04	Triagem > Comunicacao > Audio	1
+2026-04	Triagem > Comunicacao > E-mail	1
+2026-04	Triagem > Comunicacao > E-mail	1
+2026-04	Triagem > Comunicacao > Ligacao	1
+2026-04	Triagem > Comunicacao > Ligacao	1
+2026-04	Triagem > Comunicacao > Ligacao	1
+2026-04	Triagem > Comunicacao > WhatsApp	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Erro	1
+2026-04	Triagem > Hardware > Headset	1
+2026-04	Triagem > Hardware > Headset	1
+2026-04	Triagem > Hardware > Headset	1
+2026-04	Triagem > Hardware > Headset	1
+2026-04	Triagem > Hardware > Headset	1
+2026-04	Triagem > Hardware > Impressora	1
+2026-04	Triagem > Hardware > Lentidao	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Monitor	1
+2026-04	Triagem > Hardware > Mouse	1
+2026-04	Triagem > Hardware > Mouse	1
+2026-04	Triagem > Hardware > Mouse	1
+2026-04	Triagem > Hardware > Teclado	1
+2026-04	Triagem > Hardware > Teclado	1
+2026-04	Triagem > Hardware > Teclado	1
+2026-04	Triagem > Rede > Chip	1
+2026-04	Triagem > Rede > Chip	1
+2026-04	Triagem > Rede > Chip	1
+2026-04	Triagem > Rede > Chip	1
+2026-04	Triagem > Rede > Internet	1
+2026-04	Triagem > Rede > Internet	1
+2026-04	Triagem > Rede > Internet	1
+2026-04	Triagem > Rede > Internet	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Rede > Portal / Site	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > Acordo / Proposta	1
+2026-04	Triagem > Sistema > API	1
+2026-04	Triagem > Sistema > API	1
+2026-04	Triagem > Sistema > API	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Aplicativo / Software	1
+2026-04	Triagem > Sistema > Boleto	1
+2026-04	Triagem > Sistema > Boleto	1
+2026-04	Triagem > Sistema > Boleto	1
+2026-04	Triagem > Sistema > Cadastro / Base	1
+2026-04	Triagem > Sistema > Cadastro / Base	1
+2026-04	Triagem > Sistema > Cadastro / Base	1
+2026-04	Triagem > Sistema > Cadastro / Base	1
+2026-04	Triagem > Sistema > Erro	1
+2026-04	Triagem > Sistema > Erro	1
+2026-04	Triagem > Sistema > Erro	1
+2026-04	Triagem > Sistema > Negociacao	1
+2026-04	Triagem > Sistema > Negociacao	1
+2026-04	Triagem > Sistema > Negociacao	1
+2026-04	Triagem > Sistema > Negociacao	1
+2026-04	Triagem > Sistema > Negociacao	1
+2026-04	Triagem > Sistema > Protheus / Flex	1
+2026-04	Triagem > Sistema > Protheus / Flex	1
+2026-04	Triagem > Sistema > Protheus / Flex	1
+2026-04	Triagem > Sistema > Protheus / Flex	1
+2026-04	Triagem > Sistema > Protheus / Flex	1
+2026-04	Triagem > Sistema > Recupera	1
+2026-04	Triagem > Sistema > Recupera	1
+2026-04	Triagem > Sistema > Recupera	1
+2026-04	Triagem > Sistema > Regra	1
+2026-04	Triagem > Sistema > Regra	1
+2026-04	Triagem > Sistema > Regra	1
+2026-04	Triagem > Sistema > WhatsApp / SVV	1
+2026-04	Triagem > Sistema > WhatsApp / SVV	1
+2026-04	Triagem > Sistema > WhatsApp / SVV	1
+2026-05	Triagem > Acesso > Criacao	6
+2026-05	Triagem > Rede > Chip	6
+2026-05	Triagem > Sistema > Acordo / Proposta	4
+2026-05	Triagem > Comunicacao > E-mail	3
+2026-05	Triagem > Comunicacao > WhatsApp	3
+2026-05	Triagem > Sistema > Protheus / Flex	3
+2026-05	Triagem > Hardware > Erro	2
+2026-05	Triagem > Hardware > Headset	2
+2026-05	Triagem > Hardware > Headset	2
+2026-05	Triagem > Rede > Chip	2
+2026-05	Triagem > Rede > Internet	2
+2026-05	Triagem > Sistema > Acordo / Proposta	2
+2026-05	Triagem > Acesso > E-mail	1
+2026-05	Triagem > Acesso > Permissao	1
+2026-05	Triagem > Acesso > Reset de senha	1
+2026-05	Triagem > Acesso > Reset de senha	1
+2026-05	Triagem > Administrativo > Solicitacao	1
+2026-05	Triagem > Comunicacao > E-mail	1
+2026-05	Triagem > Comunicacao > Ligacao	1
+2026-05	Triagem > Comunicacao > WhatsApp	1
+2026-05	Triagem > Comunicacao > WhatsApp	1
+2026-05	Triagem > Hardware > Erro	1
+2026-05	Triagem > Hardware > Erro	1
+2026-05	Triagem > Hardware > Erro	1
+2026-05	Triagem > Hardware > Headset	1
+2026-05	Triagem > Hardware > Impressora	1
+2026-05	Triagem > Hardware > Lentidao	1
+2026-05	Triagem > Hardware > Mouse	1
+2026-05	Triagem > Hardware > Teclado	1
+2026-05	Triagem > Rede > Chip	1
+2026-05	Triagem > Rede > Chip	1
+2026-05	Triagem > Rede > Portal / Site	1
+2026-05	Triagem > Rede > Portal / Site	1
+2026-05	Triagem > Rede > Portal / Site	1
+2026-05	Triagem > Sistema > Acordo / Proposta	1
+2026-05	Triagem > Sistema > Acordo / Proposta	1
+2026-05	Triagem > Sistema > Acordo / Proposta	1
+2026-05	Triagem > Sistema > Acordo / Proposta	1
+2026-05	Triagem > Sistema > Aplicativo / Software	1
+2026-05	Triagem > Sistema > Erro	1
+2026-05	Triagem > Sistema > WhatsApp / SVV	1
+2026-05	Triagem > Sistema > WhatsApp / SVV	1
