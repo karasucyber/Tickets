@@ -1,3922 +1,977 @@
 ﻿[
     {
         "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  23
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  17
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  14
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  13
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  13
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "81"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Regra",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-06",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-06",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  14
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
+        "quantidade":  "13"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  2
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
+        "quantidade":  "144"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - API",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "6"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Regra",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Regra",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-07",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-07",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "77"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - API",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-08",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Regra",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-08",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Ajuste de API / integracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  2
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "97"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Comunicacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-09",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-09",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  14
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  12
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "146"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - API",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Comunicacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "9"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2025-10",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-10",
-        "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "138"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Aplicativo / Software",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Comunicacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "6"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-11",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-11",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2025-12",
+        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
+        "quantidade":  "119"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Comunicacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2025-12",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2025-12",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  12
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  12
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Regeneracao de boleto",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "137"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Boleto",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Cadastro / Base",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Comunicacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "6"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Recupera",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - Regra",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-01",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-01",
-        "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  17
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  10
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  8
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  2
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  1
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2026-02",
+        "nome_solucao":  "Aguardando prazo externo",
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "35"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Regeneracao de boleto",
-        "quantidade":  1
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2026-02",
+        "nome_solucao":  "Regularizacao de acordo / negociacao",
+        "quantidade":  "25"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Acesso",
-        "quantidade":  1
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2026-02",
+        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
+        "quantidade":  "89"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Administrativo",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-02",
-        "nome_solucao":  "Sem registro de solucao - Negociacao",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2026-02",
+        "nome_solucao":  "Sem registro de solucao - Rede / Chip",
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-02",
         "nome_solucao":  "Sem registro de solucao - Sistema",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  18
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  13
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  11
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  9
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  7
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  6
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de valor",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  3
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de valor",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de valor",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Ajuste de API / integracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de API / integracao",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
+        "quantidade":  "46"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Ajuste de valor",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de valor",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Ajuste de valor",
-        "quantidade":  1
+        "quantidade":  "6"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
+        "quantidade":  "11"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Direcionamento para area responsavel",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "49"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
+        "quantidade":  "13"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Manutencao preventiva de equipamento",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
+        "quantidade":  "38"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
+        "quantidade":  "15"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Regeneracao de boleto",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
+        "quantidade":  "42"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "9"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Sem registro de solucao - Aplicativo / Software",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Sem registro de solucao - Hardware",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-03",
         "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-03",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  5
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  4
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Criacao de acesso",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  2
+        "quantidade":  "15"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  2
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Criacao de acesso",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aberto incorretamente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
+        "quantidade":  "7"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Ajuste de API / integracao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  1
+        "quantidade":  "35"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Ajuste de valor",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Atualizacao aplicada",
-        "quantidade":  1
+        "quantidade":  "4"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Criacao de acesso",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Criacao de acesso",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Criacao de acesso",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Direcionamento para area responsavel",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Direcionamento para area responsavel",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Direcionamento para area responsavel",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  1
+        "quantidade":  "9"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "11"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Informacao insuficiente",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Instalacao / atualizacao de software",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Manutencao preventiva de equipamento",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Orientacao ao usuario",
-        "quantidade":  1
+        "quantidade":  "18"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
+        "quantidade":  "24"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
+        "quantidade":  "27"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Reset de senha / desbloqueio",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Sem registro de solucao - WhatsApp / SVV",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-04",
         "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-04",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  4
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Encerrado sem interacao",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  3
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de configuracao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Criacao de acesso",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Encerrado sem interacao",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Entrega ou substituicao de item",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Instalacao / atualizacao de software",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  2
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Troca por defeito",
-        "quantidade":  2
+        "nome_solucao":  "Aberto incorretamente",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Acionamento de terceiro",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Aguardando prazo externo",
-        "quantidade":  1
+        "nome_solucao":  "Ajuste",
+        "quantidade":  "1"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "Ajuste de API / integracao",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
+        "quantidade":  "2"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de comunicacao / campanha",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
+        "nome_solucao":  "Ajuste de configuracao",
+        "quantidade":  "17"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Ajuste de permissao",
-        "quantidade":  1
+        "quantidade":  "5"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Analise / validacao",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
+        "nome_solucao":  "CONFIGURAÇÃO-DESKTOP",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Configuracao de periferico",
-        "quantidade":  1
+        "nome_solucao":  "Correcao de dados / base",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Criacao de acesso",
-        "quantidade":  1
+        "quantidade":  "4"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "Direcionamento para area responsavel",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "quantidade":  "16"
     },
     {
         "ano_mes":  "2026-05",
-        "nome_solucao":  "Em atendimento / sem solucao registrada",
-        "quantidade":  1
+        "nome_solucao":  "Encerrado sem interacao",
+        "quantidade":  "5"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "Entrega ou substituicao de item",
+        "quantidade":  "2"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "Fechado / sem solucao registrada",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Fechamento sem detalhamento tecnico",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Instalacao / atualizacao de software",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Reconexao / restabelecimento",
-        "quantidade":  1
+        "quantidade":  "8"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Regularizacao de acordo / negociacao",
-        "quantidade":  1
+        "quantidade":  "2"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "Reset de senha / desbloqueio",
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
-    },
-    {
-        "ano_mes":  "2026-05",
-        "nome_solucao":  "Sem falha identificada",
-        "quantidade":  1
+        "quantidade":  "3"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Sem registro de solucao - Acordo / Proposta",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Sem registro de solucao - Protheus / Flex",
-        "quantidade":  1
+        "quantidade":  "1"
     },
     {
         "ano_mes":  "2026-05",
         "nome_solucao":  "Troca por defeito",
-        "quantidade":  1
+        "quantidade":  "7"
+    },
+    {
+        "ano_mes":  "2026-05",
+        "nome_solucao":  "WHATSAPP-RECONECTADO",
+        "quantidade":  "1"
     }
 ]
